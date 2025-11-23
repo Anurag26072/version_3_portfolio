@@ -1,0 +1,261 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f6f7;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ---------------- HEADER ---------------- */
+header {
+  background: #0b4db8;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+/* ⭐ NAVBAR RIGHT SIDE */
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.hero-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem 2rem;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.fsd-animated {
+  background: linear-gradient(90deg, #ff0000, #ff7a00, #ffee00, #00ff00, #00d5ff, #2f00ff, #ff00ea);
+  -webkit-background-clip: text;
+  color: transparent;
+  font-weight: 700;
+  animation: fsdColor 3s linear infinite;
+}
+
+@keyframes fsdColor {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+.hero-img img {
+  height: 260px;
+  width: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid #d8e2ef;
+}
+
+/* ---------------- ABOUT ---------------- */
+#About {
+  padding: 2rem;
+}
+
+#About h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------------- SKILLS ---------------- */
+#Technical_Skill {
+  padding: 2rem;
+}
+
+#Technical_Skill h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+}
+
+/* ⭐ EXACT BLUE SKILL CARDS ⭐ */
+.skill-box {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.skill-card {
+  background: #0b4db8;
+  color: white;
+  padding: 1rem;
+  width: 250px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  background: #063f96;
+  transform: translateY(-5px);
+}
+
+/* ---------------- PROJECTS ---------------- */
+#Project {
+  padding: 2rem;
+}
+
+#Project h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.project-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 1rem auto;
+  box-shadow: 0px 5px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 0.8rem;
+  color: #0b4db8;
+  font-weight: 600;
+}
+
+/* ---------------- CONTACT FORM ---------------- */
+#Contact {
+  padding: 2rem;
+  text-align: center;
+}
+
+#Contact h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+form {
+  background: white;
+  max-width: 350px;
+  margin: auto;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0px 5px 10px rgba(0,0,0,0.1);
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  margin: 0.5rem 0;
+  border: 2px solid #0b4db8;
+  border-radius: 6px;
+}
+
+form button {
+  width: 100%;
+  padding: 0.7rem;
+  background: #0b4db8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #063f96;
+}
+
+/* ---------------- SOCIAL ICONS ---------------- */
+footer div img {
+  margin: 0.5rem;
+  transition: 0.3s;
+}
+
+footer div img:hover {
+  transform: scale(1.2);
+}
+
+/* ---------------- BACK TO TOP ---------------- */
+#back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #0b4db8;
+  padding: 0.8rem 1.2rem;
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#back-to-top:hover {
+  background: #063f96;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+  .hero-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img img {
+    margin-top: 1.5rem;
+  }
+
+  .skill-box {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ---------- COPYRIGHT SECTION ---------- */
+footer .copyright {
+  background: #0b4db8;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  margin-top: 1.5rem;
+}
